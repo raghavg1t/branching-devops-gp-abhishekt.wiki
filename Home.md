@@ -1,4 +1,4 @@
-Welcome to the branching-devops-gp-abhishekt wiki!
+Welcome to the branching-devops-gp-abhishekt wiki! https://www.youtube.com/watch?v=WUra9ugnVhs
 
 is it that a feature branch gets deployed into k8s cluster going through jenkins and argocd and also at the same time it gets merged with main branch and again go through jenkins and argo cd into k8s cluster, that means twicw this cycle happens for every feature branch
 ChatGPT
